@@ -52,9 +52,9 @@ All available properties:
 
 **`id`** - The ID for your module. This must match the ID used if you are creating a Qt Plugin as your module content.
 
-**`qml`** - An array containing paths to QML components to load. The first one will be instanced and placed into the space when your module is enabled. If this property is present then the binaries will not be instanced, but will be accessible from QML instantly.
+**`qml`** - An array containing paths to QML components to load. The QML components will be loaded in order. The last one will be instanced and placed into the space when your module is enabled. If this property is present then the binaries will not be instanced, but will be accessible from QML instantly.
 
-**`binaries`** - An array containing paths to compiled binary Qt plugins to load. The first one will be instanced and placed into the space when your module is enabled unless there are QML files to load.
+**`binaries`** - An array containing paths to compiled binary Qt plugins to load. Each binary will be loaded in order. The last one will be instanced and placed into the space when your module is enabled unless there are QML files to load.
 
 ## config.json
 `config.json` contains the default configuration, including both user and system properties. All system properties may be overwritten by root, and all user properties may be overwritten by the user at any time.
