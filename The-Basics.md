@@ -53,7 +53,7 @@ All available properties:
 
 **`id`** - The ID for your module. This must match the ID used if you are creating a Qt Plugin as your module content.
 
-**`type`** - The type of module. This must be one of `generic`, `lens`, `lens-frame`, `panel`, `panel-shell`, `keyboard` or `keyboard-adapter`.
+**`type`** - The type of module. This must be one of `generic`, `app-shell`, `lens`, `lens-frame`, `panel`, `panel-shell`, `keyboard` or `keyboard-adapter`.
 
 **`qml`** - An array containing paths to QML components to load. The QML components will be loaded in order. The last one will be instanced and placed into the space when your module is enabled. If this property is present then the binaries will not be instanced, but will be accessible from QML instantly.
 
