@@ -13,7 +13,7 @@ The basic directory structure of a module is:
 As all JSON files are pure JSON, every key and value must be a string.
 
 ## module.json
-Inside `module.json` contains the information needed to properly load the plugin. Example:
+Inside `module.json` contains the information needed to properly load the module. Example:
 ```json
 {
     "name": "Example Module",
