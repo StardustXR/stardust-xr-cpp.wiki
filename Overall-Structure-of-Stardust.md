@@ -14,6 +14,13 @@ As Stardust is an XR UI and there is no set terminology for many XR elements, th
 ### Core
 **`Module`** - additional code to add functionality to Stardust.
 
+### Core functionality modules
+**`Keyboard Adapter`** - an object that can change the output of virtual keyboards. Examples include custom IMEs, autocorrect, and text suggestion. A virtual keyboard is plugged into the input, and the output is connected to another keyboard input.
+
+**`Virtual Keyboard`** - same as any virtual keyboard, but has a wire that can connect to inputs on panel shells, keyboard adapters, and other inputs.
+
+**`Physical Keyboard Adapter`** - built into Stardust Core, this is a virtual keyboard that simply takes the input from physical keyboards via libinput and allows it to be connected to multiple applications via wire.
+
 ### 2D content modules
 **`Panel`** - an adapter that allows Stardust to interact and view 2D content such as Wayland surfaces, X windows, and web pages.
 
@@ -25,11 +32,6 @@ As Stardust is an XR UI and there is no set terminology for many XR elements, th
 **`Lens`** - an adapter that allows Stardust to interact and view XR content such as OpenXR clients, SteamVR games, and Exokit Reality Tabs.
 
 **`Lens Frame`** - a container around any lens that defines how you can interact with it and composite it in XR. There can only be 1 type of lens frame that applies to all lenses, as compositing would not work otherwise.
-
-### Core functionality modules
-**`Virtual Keyboard`** - same as any virtual keyboard, but has a wire that can connect to inputs on panel shells, keyboard adapters, and other inputs.
-
-**`Keyboard Adapter`** - an object that can change the output of virtual keyboards. Examples include custom IMEs, autocorrect, and text suggestion. A virtual keyboard is plugged into the input, and the output is connected to another keyboard input.
 
 ## Running Applications in Stardust
 Here is a flowchart to show how 2D and XR applications will run inside Stardust:
