@@ -1,5 +1,5 @@
 ## Introduction
-"Stardust" itself refers to a complete user interface comprised of Stardust Core and enough modules to make a usable UI. "Stardust Core" only refers to the core that includes the engine, API, input, module loader, and OpenXR integration.
+"Stardust" itself refers to a complete user interface comprised of Stardust Core and enough modules to make it usable independent of another device. "Stardust Core" only refers to the core that includes the engine, API, input, module loader, and OpenXR integration.
 
 Stardust Core must use modules to expand its capability. Modules have a wide range of capabilities:
 * Application compatibility (Wayland, OpenXR, etc.)
