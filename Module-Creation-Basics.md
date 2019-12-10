@@ -1,6 +1,4 @@
 ## Introduction
-Modules are pieces added onto Stardust that increase its functionality. There are many types of module.
-
 Modules can include QML files and/or Qt Plugins for their content. These are linked through `module.json`.
 
 The basic directory structure of a module is:
