@@ -8,8 +8,6 @@ The basic directory structure of a module is:
 └── module.json
 ```
 
-As all JSON files are pure JSON, every key and value must be a string.
-
 ## module.json
 Inside `module.json` contains the information needed to properly load the module. Example:
 ```json
