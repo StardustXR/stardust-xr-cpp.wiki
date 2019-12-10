@@ -33,6 +33,6 @@ As Stardust is an XR UI and there is no set terminology for many XR elements, th
 
 **`Lens Frame`** - a container around any lens that defines how you can interact with it and composite it in XR. There can only be 1 type of lens frame that applies to all lenses, as compositing would not work otherwise.
 
-## Running Applications in Stardust
+## 2D/XR Modules
 Here is a flowchart to show how 2D and XR applications will run inside Stardust:
 ![Flowchart of Stardust](https://i.imgur.com/9cGZlRl.png)
