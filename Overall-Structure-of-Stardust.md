@@ -12,7 +12,7 @@ Stardust Core must use modules to expand its capability. Modules have a wide ran
 As Stardust is an XR UI and there is no set terminology for many XR elements, this is the current language used in Stardust documentation and source code:
 
 ### Core
-**`Module`** - additional code to add functionality to Stardust.
+**`Module`** - additional code to add functionality to Stardust. These can be hotplugged at will by the user.
 
 ### Core functionality modules
 **`Keyboard Adapter`** - an object that can change the output of virtual keyboards. Examples include custom IMEs, autocorrect, and text suggestion. A virtual keyboard is plugged into the input, and the output is connected to another keyboard input.
