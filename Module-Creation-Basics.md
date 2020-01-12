@@ -30,7 +30,15 @@ Inside `module.json` contains the information needed to properly load the module
     ],
     "deps": [
         "org.stardustxr.logmessage"
-    ]
+    ],
+    "autostart": {
+        "qml": [
+            "Example.qml"
+        ],
+        "binaries": [
+            "example_binary"
+        ]
+    }
 }
 ```
 
@@ -59,6 +67,8 @@ All available properties:
 **`binaries`** - An array containing paths to compiled binary Qt plugins to load. Each binary will be loaded in order. The last one will be instanced and placed into the space when your module is enabled unless there are QML files to load.
 
 **`deps`** - An array containing the IDs of all module dependencies. If a dependency is not found the module will not load and will print an error to the log. If no module dependencies are needed, do not include this property.
+
+**`autostart`** - An object containing "qml" and/or "binaries" arrays containing the filenames of objects to instantiate immediately after the module is created.
 
 ## config.json
 `config.json` contains the default configuration, including both user and system properties. All system properties may be overwritten by root, and all user properties may be overwritten by the user at any time.
