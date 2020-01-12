@@ -68,7 +68,7 @@ All available properties:
 
 **`deps`** - An array containing the IDs of all module dependencies. If a dependency is not found the module will not load and will print an error to the log. If no module dependencies are needed, do not include this property.
 
-**`autostart`** - An object containing "qml" and/or "binaries" arrays containing the filenames of objects to instantiate immediately after the module is created.
+**`autostart`** - An object containing "qml" and/or "binaries" arrays containing the filenames of objects to instantiate immediately after the module is created. These will be instantiated in an unknown order.
 
 ## config.json
 `config.json` contains the default configuration, including both user and system properties. All system properties may be overwritten by root, and all user properties may be overwritten by the user at any time.
