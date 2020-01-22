@@ -5,7 +5,8 @@ The basic directory structure of a module is:
 ```
 [Short Module Name]
 ├── config.json
-└── module.json
+├── module.json
+└── [QML files]
 ```
 
 ## module.json
