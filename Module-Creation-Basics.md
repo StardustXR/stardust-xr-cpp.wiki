@@ -31,14 +31,9 @@ Inside `module.json` contains the information needed to properly load the module
     "deps": [
         "org.stardustxr.logmessage"
     ],
-    "autostart": {
-        "qml": [
-            "Example.qml"
-        ],
-        "binaries": [
-            "example_binary"
-        ]
-    }
+    "autostart": [
+        "Example.qml"
+    ]
 }
 ```
 
