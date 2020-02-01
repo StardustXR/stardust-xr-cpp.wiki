@@ -31,7 +31,7 @@ As Stardust is an XR UI and there is no set terminology for many XR elements, th
 
 **`Lens`** - an adapter that allows Stardust to interact and view XR content such as OpenXR clients, SteamVR games, and Exokit Reality Tabs.
 
-**`Lens Frame`** - a container around any lens that defines how you can interact with it and composite it in XR. There can only be 1 type of lens frame that applies to all lenses, as compositing would not work otherwise.
+**`Lens Frame`** - a container around any lens that defines how you can interact with it and composite it in XR. The other method of compositing is by layers, however lens frames do not by default fill your whole view so they are optimized for application development and temporary information filters.
 
 ## 2D/XR Modules
 Here is a flowchart to show how 2D and XR applications will run inside Stardust:
